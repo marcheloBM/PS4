@@ -4,8 +4,10 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>PS4 Exploit 9.00</title>
+	<title>PS4 Firmware 9.00 | Información y métodos - Marchelo</title>
+	<meta name="description" content="Información sobre métodos de exploit para PlayStation 4 con firmware 9.00. Proyecto orientado exclusivamente a esa versión; otras versiones no han sido probadas.">
 	<link rel="stylesheet" href="css/boton.css">
+<link rel="stylesheet" href="css/ps4.css">
 </head>
 
 <body>
@@ -21,14 +23,18 @@
 
 	<div class="content">
 		<h2>PlayStation 4 Firmware 9.00</h2>
-		<p>Estamos trabajando para su PlayStation 4 con firmware 9.00 compatible con PS4Exploit.</p>
-		<p>Manténgase al tanto para nuevas actualizaciones que permitirán desbloquear su consola.</p>
+		<section class="aviso-firmware" aria-label="Aviso de compatibilidad">
+            <h3>Importante: solo PlayStation 4 con firmware 9.00</h3>
+            <p>Esta web está enfocada exclusivamente en PlayStation 4 con firmware <strong>9.00</strong>. No está destinada a otras versiones del sistema.</p>
+            <p>No dispongo de una consola con otros firmwares para probar su funcionamiento. Por ello, <strong>no confirmo compatibilidad ni funcionamiento en versiones distintas de 9.00</strong>.</p>
+            <p>Este proyecto es informativo y está en desarrollo. La presencia de un método en la lista no garantiza que funcione en todos los equipos, y esta página no ejecuta ningún exploit por sí misma.</p>
+        </section>
 		<p><strong>Exploit disponible desde el:</strong> 30-05-2026</p>
 
 		<table>
 			<thead>
 				<tr>
-					<th colspan="3">Métodos de Exploit Disponibles</th>
+					<th colspan="3">Métodos documentados para firmware 9.00</th>
 				</tr>
 				<tr>
 					<th>Método</th>
@@ -66,19 +72,26 @@
 		</table>
 
 		<div class="buttons">
-			<button onclick="history.back()">Atrás</button>
-			<button onclick="document.documentElement.requestFullscreen()">Pantalla Completa</button>
-			<button onclick="alert('Zoom no disponible')">Zoom</button>
-			<button onclick="alert('Menú de opciones')">Menú</button>
-			<button onclick="alert('OK')">Aceptar</button>
-		</div>
-	</div>
+			<button type="button" id="btnAtras">Atrás</button>
+			<button type="button" id="btnPantalla">Pantalla completa</button>
+			<button type="button" id="btnZoom">Zoom: 100%</button>
+			<button type="button" id="btnMenu" aria-expanded="false" aria-controls="panelOpciones">Menú</button>
+			<button type="button" id="btnAceptar">Aceptar</button>
+        </div>
+        <div id="panelOpciones" class="panel-opciones" hidden>
+            <strong>Opciones de lectura</strong>
+            <p>Usa Zoom para ampliar el texto. Aceptar confirma el aviso de compatibilidad y cierra este menú.</p>
+            <button type="button" id="btnRestablecer">Restablecer zoom</button>
+        </div>
+        <p id="estadoInterfaz" role="status" aria-live="polite">Controles de lectura disponibles. Su funcionamiento depende del navegador.</p>
+    </div>
 
 	<footer>
 		<span>© 2026 PS4 Exploit - Marchelo</span>
-		<span>Última actualización: 30-05-2026</span>
+		<span>Fecha indicada en la versión original: 30-05-2026</span>
 	</footer>
 
+<script src="js/ps4.js" defer></script>
 </body>
 
 </html>
