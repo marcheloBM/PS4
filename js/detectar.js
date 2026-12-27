@@ -9,7 +9,7 @@ function ps4chk(){
 		case "PlayStation":
 			switch (fwVersion) {
 				case fwCompat[0]:
-					window.location.href ="9.00/index.html"
+					window.location.replace("9.00/index.html");
 					break;
 					
 				default:
@@ -27,8 +27,8 @@ function ps4chk(){
 }
 
 function disable_PS4(){
-	window.location.href ="./Home.html";
+	window.location.replace("PS4.html");
 }
 function disable_all(){
-	window.location.href ="../Home/index.html";
+	window.location.replace("https://marchelobm.github.io/");
 }
